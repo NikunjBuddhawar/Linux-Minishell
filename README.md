@@ -1,6 +1,4 @@
-Sure. Here is the raw `README.md` content without the author section:
 
-````md
 # MiniShell
 
 A lightweight Unix-like command-line shell implemented in C++ using POSIX system calls.
@@ -43,7 +41,7 @@ Install the required compiler:
 ```bash
 sudo apt update
 sudo apt install g++
-````
+```
 
 ### Windows
 
@@ -329,5 +327,3 @@ This project provides practical experience with:
 * Background processes
 * POSIX system calls
 
-```
-```
