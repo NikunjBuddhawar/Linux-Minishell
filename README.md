@@ -279,14 +279,6 @@ minishell/
 
 This is a lightweight MiniShell intended to demonstrate core Unix process and system-call concepts.
 
-Current limitations include:
-
-* Only basic command parsing is supported.
-* Quoted arguments are not fully handled.
-* Only a single pipe is supported.
-* Background pipelines are not currently supported.
-* Advanced shell features such as job control, environment-variable expansion, command substitution, wildcard expansion, and shell scripting are not implemented.
-* Input redirection using `<` is not currently supported.
 
 ## Technologies
 
@@ -312,18 +304,5 @@ Current limitations include:
 | `chdir()`   | Changes the current working directory          |
 | `signal()`  | Configures signal handling                     |
 
-## Learning Objectives
 
-This project provides practical experience with:
-
-* Unix process creation and execution
-* Parent-child process relationships
-* Process synchronisation
-* File descriptor management
-* Inter-process communication
-* Pipes
-* I/O redirection
-* Signal handling
-* Background processes
-* POSIX system calls
 
